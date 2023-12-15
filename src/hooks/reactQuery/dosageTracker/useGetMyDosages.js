@@ -17,7 +17,7 @@ export const useGetMyDosages = (
 ) => {
   const axios = useAxios();
 
-  const urlKey = ApiCollection.dosage.logBlog;
+  const urlKey = ApiCollection.dosage.myDosages;
 
   return useQuery({
     queryKey: [urlKey],
